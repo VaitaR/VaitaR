@@ -1,23 +1,20 @@
-# Hi there, I'm Andrew
+# Andrew Shivalin
 
-## Analytics Engineer | Web3 Analyst
-Data Specialist with 8 years of experience in data analysis and data engineering. Experienced in designing and enhancing data processes and infrastructures for web, mobile, and blockchain platforms. 
+**Lead AI Analytics Engineer** — I build analytics platforms and AI systems that turn complex product and on-chain data into decisions: from pipelines and semantic layers to text-to-SQL agents business teams actually use.
 
-### What I Do
-- AI Analytics transformation enthusiast
-- Master Web3 data and blockchain analytics
-- Build analytics solutions from scratch
-- Create useful data visualizations and dashboards
-- Can collaborate with cross-functional teams to solve any challenge
+## What I do
+- **AI in analytics, end to end** — text-to-SQL agents (internal system handling ~30% of simple analytical requests), LLM-enriched event pipelines, AI-first BI, AI adoption programs
+- **Data platforms from scratch** — DWH / ETL / semantic layers on ClickHouse · dbt · Airflow · AWS; Postgres→ClickHouse migrations with 10x+ speedups
+- **Fintech & Web3 domain depth** — 6+ years: on-chain analytics for a peak $2.5B AUM staking platform, 100+ DeFi protocol integrations, proof-of-reserves
 
-### Tech Stack
-AI Agents, LangFuse, LangChain, Codex, Claude Code
-<br> Python, SQL (Clickhouse, Postgres, BigQuery), Tableau, Superset, Dune Analytics, Airflow
+## Selected public work
+- 🥈 [2nd place of 41 — Dune Dashboards Contest](https://t.me/dedust_en/116) (DeDust.io × TON Foundation, 2025) → [dashboard](https://dune.com/vaitar/dedust)
+- 📊 [Dune profile](https://dune.com/vaitar) — top-500 on Dune's global creators leaderboard
+- ⛓️ [aiochainscan](https://github.com/VaitaR/aiochainscan) — async Python client for blockchain explorer APIs (PyPI)
+- 🤖 [msg_distiller](https://github.com/VaitaR/msg_distiller) — LLM pipeline extracting structured events from Slack/Telegram
 
-### Public activity
-[Dune Portfolio, top 500 Dune creator](https://dune.com/vaitar)
-<br>[🥈2nd Place — Ton Dune Dashboards Contest](https://t.me/dedust_en/116)
+## Stack
+Python · SQL · ClickHouse · dbt · Airflow · AWS · BigQuery | Claude/Claude Code · LangChain · Langfuse · RAG · AI agents | Tableau · Superset · Grafana · Dune
 
-### Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashivalin/)
-
+## Contact
+[LinkedIn](https://www.linkedin.com/in/ashivalin/) · andrey.shivalin@gmail.com
