@@ -8,7 +8,7 @@
 - **Fintech & Web3 domain depth** — 6+ years: on-chain analytics for a peak $2.5B AUM staking platform, 100+ DeFi protocol integrations, proof-of-reserves
 
 ## Selected public work
-- [2nd place of 41 — Dune Dashboards Contest](https://t.me/dedust_en/116) (DeDust.io × TON Foundation, 2025) → [dashboard](https://dune.com/vaitar/dedust)
+- [2nd place - Dune Dashboards Contest](https://t.me/dedust_en/116) (DeDust.io × TON Foundation, 2025) → [dashboard](https://dune.com/vaitar/dedust)
 - [Dune profile](https://dune.com/vaitar) — top-500 on Dune's global creators leaderboard
 - [aiochainscan](https://github.com/VaitaR/aiochainscan) — async Python client for blockchain explorer APIs (PyPI)
 - [msg_distiller](https://github.com/VaitaR/msg_distiller) — LLM pipeline extracting structured events from Slack/Telegram
