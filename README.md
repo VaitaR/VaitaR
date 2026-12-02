@@ -14,7 +14,7 @@
 - [msg_distiller](https://github.com/VaitaR/msg_distiller) — LLM pipeline extracting structured events from Slack/Telegram
 
 ## Stack
-Python · SQL · ClickHouse · dbt · Airflow · AWS · BigQuery | Claude/Claude Code · LangChain · Langfuse · RAG · AI agents | Tableau · Superset · Grafana · Dune
+Python · SQL · ClickHouse · dbt · Airflow · AWS · BigQuery | Claude/Claude Code · AI agents | Tableau · Superset · Grafana · Dune
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/ashivalin/) · andrey.shivalin@gmail.com
