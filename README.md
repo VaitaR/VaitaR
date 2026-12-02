@@ -12,7 +12,7 @@
 - [Dune profile](https://dune.com/vaitar) — top-500 on Dune's global creators leaderboard
 - [aiochainscan](https://github.com/VaitaR/aiochainscan) — async Python client for blockchain explorer APIs (PyPI)
 - [msg_distiller](https://github.com/VaitaR/msg_distiller) — LLM pipeline extracting structured events from Slack/Telegram
-- [Habr, Article, AI Agent in Superset, Russian version](https://habr.com/ru/articles/1112936/)
+- [Habr, Article, AI Agent in Superset, Russian version](https://habr.com/ru/articles/1112936/) + [Example repo with integration](https://github.com/VaitaR/superset-ai-dock) 
 - [Onchain Research Kraken Earn](https://onchainbtc.org/research/kraken-btc-vault-yield-loop?utm_source=github&utm_medium=readmi) 
 
 ## Stack
